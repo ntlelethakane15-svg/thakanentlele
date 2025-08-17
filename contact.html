@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Laptop Store - Contact Us</title>
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: white;
+  color: black;
+}
+
+header {
+  background: black;
+  padding: 15px 40px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 1.8rem;
+}
+.logo span { color: #0dcaf0; }
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #0dcaf0;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #0dcaf0, #6610f2);
+  color: white;
+}
+.hero h2 { font-size: 2.5rem; }
+.hero .btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: white;
+  color: #333;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Products */
+.products {
+  padding: 50px;
+  text-align: center;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+.btn.order-btn {
+  background: #0dcaf0;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn.order-btn:hover { background: #0bb; }
+
+/* About */
+.about {
+  padding: 60px;
+  text-align: center;
+}
+
+/* Contact */
+.contact {
+  padding: 60px;
+  text-align: center;
+}
+.contact-info {
+  list-style: none;
+  padding: 0;
+}
+.contact-info li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.contact input{
+  border-radius: 8px;
+
+}
+img{
+  height: 50px;
+  width: 50px;
+}
+table {
+  margin-left: auto;
+  margin-right: auto;
+
+}
+  </style>
+}
+}
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">Laptop<span>Shop</span></h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    Name:<input type="text" name=""><br><br>
+    Surname:<input type="text" name=""><br><br>
+    Number:<input type="text" name=""><br><br>
+    <input type="Submit" name="">
+  </section>
+  <table border="0">
+    <tr>
+    <th colspan="3">Contact us on this social media platforms for more info</th>
+  </tr>
+  <tr>
+    <td><a href="https://www.facebook.com"><img src="facebook.jpg"></a></td>
+    <td><a href="https://www.instagram.com"><img src="instagram.jpeg"></a></td>
+    <td><a href="https://www.whatsapp.com"><img src="whatsapp.webp"></a></td>
+  </tr>
+  </table>
+
+  <footer>
+    <p>© 2025 LaptopShop | Follow us:</p>
+  </footer>
+</body>
+</html>

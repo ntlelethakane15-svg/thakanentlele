@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Laptop Store - Products</title>
+  <style>
+     body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: white;
+  color: black;
+}
+
+header {
+  background: black;
+  padding: 15px 40px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 1.8rem;
+}
+.logo span { color: #0dcaf0; }
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #0dcaf0;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #0dcaf0, #6610f2);
+  color: white;
+}
+.hero h2 { font-size: 2.5rem; }
+.hero .btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: white;
+  color: #333;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Products */
+.products {
+  padding: 50px;
+  text-align: center;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.product-card img {
+  width: 50%;
+  border-radius: 8px;
+}
+
+.product-card img:hover {
+  width: 100%;
+  border-radius: 20px;
+}
+
+}
+
+/* About */
+.about {
+  padding: 60px;
+  text-align: center;
+}
+
+/* Contact */
+.contact {
+  padding: 60px;
+  text-align: center;
+}
+.contact-info {
+  list-style: none;
+  padding: 0;
+}
+.contact-info li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">Laptop<span>Shop</span></h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="products">
+    <h2>Our Laptops</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="image\tottler.jpg" alt="Laptop 1">
+        <h3>Toddler</h3>
+        <p>M3 000.00</p>
+      </div>
+
+      <div class="product-card">
+        <img src="image\mackbook2024.webp">
+        <h3>MacBook Pro</h3>
+        <p>M15 000.00</p>
+      </div>
+
+      <div class="product-card">
+        <img src="image\corei9.webp">
+        <h3>MacBook Pro</h3>
+        <p>M15 000.00</p>
+      </div>
+
+      <div class="product-card">
+        <img src="image\book4.jpg" alt="Laptop 3">
+        <h3>Samsung book4</h3>
+        <p>M12 000.00</p>
+      </div>
+      <div class="product-card">
+        <img src="image\apare3.webp" alt="Laptop 1">
+        <h3>Acer aspare 3</h3>
+        <p>M13 000.00</p>
+      </div>
+
+      <div class="product-card">
+        <img src="image\aspare5 - Copy.webp">
+        <h3> Acer aspare 5</h3>
+        <p>M10 000.00</p>
+      </div>
+
+      <div class="product-card">
+        <img src="image\mackbook2021.jpg">
+        <h3>MacBook 2021</h3>
+        <p>M12 000.00</p>
+      </div>
+
+      <div class="product-card">
+        <img src="image\IMG-20250815-WA0155.jpg">
+        <h3>Lenovo core i5</h3>
+        <p>M5 000.00</p>
+      </div>
+
+      <div class="product-card">
+        <img src="image\IMG-20250815-WA0156.jpg">
+        <h3>HP core i5</h3>
+        <p>M6 000.00</p>
+      </div>
+
+
+
+      <div class="product-card">
+        <img src="image\Dell latitude.avif" alt="Laptop 3">
+        <h3>Dell latitude</h3>
+        <p>M12 000.00</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 LaptopShop | Follow us:</p>
+  </footer>
+</body>
+</html>
